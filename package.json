@@ -12,7 +12,7 @@
     "build": "node scripts/build.mjs",
     "test": "node --test \"tests/*.test.mjs\""
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "@opencode-ai/plugin": "^1.18.11"
   },

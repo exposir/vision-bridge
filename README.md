@@ -1,5 +1,7 @@
 # vision-bridge
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 Give text-only models (e.g. DeepSeek) image understanding — transparently, without switching models.
 
 Images are intercepted **before** they reach the text-only model, sent to a vision model, and replaced in place with a text description. The active chat model never changes — it just receives prose.
