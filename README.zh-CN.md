@@ -1,5 +1,7 @@
 # vision-bridge
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 让纯文本模型（如 DeepSeek）拥有图像理解能力——无需切换模型，完全透明。
 
 图片在到达纯文本模型**之前**被拦截，发送给视觉模型生成文字描述，并原地替换为文本。对话模型始终不变——它收到的只是文字。
@@ -210,4 +212,4 @@ npm test
 
 ## License
 
-MIT
+[MITNC-1.1](LICENSE)

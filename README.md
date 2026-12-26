@@ -259,4 +259,4 @@ detection. All API calls are mocked — the suite runs in under a second.
 
 ## License
 
-MIT
+[MITNC-1.1](LICENSE)
